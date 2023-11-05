@@ -1,1 +1,1 @@
-[[<img src="https://i.ibb.co/KD3BmHk/200-SL-reviews-sentimized-No-Copy.jpg" alt="200-SL-reviews-sentimized-No-Copy" border="0">](https://ibb.co/Mf3K9L4)](https://ibb.co/Mf3K9L4)
+[200-SL-reviews-sentimized_NoCopy.pdf](https://github.com/AnilRamsey/sentimizer/files/13259336/200-SL-reviews-sentimized_NoCopy.pdf)
