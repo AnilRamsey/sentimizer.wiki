@@ -1,1 +1,1 @@
-[img]https://i.ibb.co/KD3BmHk/200-SL-reviews-sentimized-No-Copy.jpg[/img]
+<img src="https://i.ibb.co/KD3BmHk/200-SL-reviews-sentimized-No-Copy.jpg" alt="200-SL-reviews-sentimized-No-Copy" border="0">
